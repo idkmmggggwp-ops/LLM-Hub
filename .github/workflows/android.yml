@@ -31,7 +31,7 @@ jobs:
       - name: Install Android build tools
         run: |
           sdkmanager --install \
-            "platforms;android-37" \
+            "platforms;android-36" \
             "ndk;29.0.13113456" \
             "cmake;3.31.6"
 
