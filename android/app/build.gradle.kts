@@ -21,13 +21,13 @@ plugins {
 
 android {
     namespace = "com.llmhub.llmhub"
-    compileSdk = 37
+    compileSdk = 36
     ndkVersion = "29.0.13113456"
 
     defaultConfig {
         applicationId = "com.llmhub.llmhub"
         minSdk = 27
-        targetSdk = 37
+        targetSdk = 36
         versionCode = 206
         versionName = "4.8.3"
 
