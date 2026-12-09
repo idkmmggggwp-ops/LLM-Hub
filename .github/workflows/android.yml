@@ -26,9 +26,15 @@ jobs:
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
 
+      - name: Accept Android SDK licenses
+        run: yes | sdkmanager --licenses >/dev/null 2>&1 || true
+
       - name: Install Android build tools
         run: |
           sdkmanager --install \
+            "platform-tools" \
+            "platforms;android-35" \
+            "platforms;android-36" \
             "platforms;android-37" \
             "ndk;29.0.13113456" \
             "cmake;3.31.6"
